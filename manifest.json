@@ -1,0 +1,19 @@
+{
+  "name": "أطفال أحباب الله",
+  "short_name": "أحباب الله",
+  "description": "عالم المرح والتعلم للأطفال - قرآن، تعليم، ألعاب، ومواقيت صلاة",
+  "start_url": "/ahbab-allah/",
+  "scope": "/ahbab-allah/",
+  "display": "standalone",
+  "background_color": "#0ea5e9",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
